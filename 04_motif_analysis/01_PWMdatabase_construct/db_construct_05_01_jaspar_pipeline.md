@@ -1,0 +1,1 @@
+https://bitbucket.org/CBGR/jaspar_curation_pipeline/src/main/
